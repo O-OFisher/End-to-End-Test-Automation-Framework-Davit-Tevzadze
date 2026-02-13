@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Automation Exercise Test Suite" parallel="methods" thread-count="3">
+    
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    </listeners>
+
+    <test name="UI Tests" preserve-order="false">
+        <classes>
+            <class name="com.automationexercise.ui.TestCase01_RegisterUser"/>
+            <class name="com.automationexercise.ui.TestCase02_LoginUserCorrect"/>
+            <class name="com.automationexercise.ui.TestCase03_LoginUserIncorrect"/>
+            <class name="com.automationexercise.ui.TestCase04_LogoutUser"/>
+            <class name="com.automationexercise.ui.TestCase05_RegisterUserExistingEmail"/>
+            <class name="com.automationexercise.ui.TestCase06_ContactUsForm"/>
+            <class name="com.automationexercise.ui.TestCase07_VerifyTestCasesPage"/>
+            <class name="com.automationexercise.ui.TestCase08_VerifyAllProductsAndDetail"/>
+            <class name="com.automationexercise.ui.TestCase09_SearchProduct"/>
+            <class name="com.automationexercise.ui.TestCase10_VerifySubscriptionHomePage"/>
+        </classes>
+    </test>
+
+    <test name="API Tests" preserve-order="false">
+        <classes>
+            <class name="com.automationexercise.api.API01_GetAllProductsList"/>
+            <class name="com.automationexercise.api.API02_PostToAllProductsList"/>
+            <class name="com.automationexercise.api.API03_GetAllBrandsList"/>
+            <class name="com.automationexercise.api.API04_PutToAllBrandsList"/>
+            <class name="com.automationexercise.api.API05_PostToSearchProduct"/>
+            <class name="com.automationexercise.api.API06_PostToSearchProductWithoutParameter"/>
+            <class name="com.automationexercise.api.API07_PostToVerifyLoginValidDetails"/>
+            <class name="com.automationexercise.api.API08_PostToVerifyLoginWithoutEmail"/>
+            <class name="com.automationexercise.api.API09_DeleteToVerifyLogin"/>
+            <class name="com.automationexercise.api.API10_PostToVerifyLoginInvalidDetails"/>
+        </classes>
+    </test>
+
+</suite>
